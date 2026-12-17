@@ -42,7 +42,7 @@ runs:
 
     - name: Configure yamllint
       id: configure
-      run: ${{ github.action_path }}/src/emit_yamllint_yml.sh
+      run: ${{ github.action_path }}/src/emit-yamllint-yml.sh
       shell: sh
 
     - name: Lint YAML Files
