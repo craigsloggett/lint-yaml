@@ -2,6 +2,10 @@
 
 A composite action for linting YAML files.
 
+A repository with its own `yamllint` configuration keeps it. Any other
+repository is linted with the default in `src/emit_yamllint_yml.sh`, written
+outside the workspace.
+
 ## Usage
 
 ```yaml

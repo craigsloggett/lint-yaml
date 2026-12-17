@@ -40,7 +40,14 @@ runs:
         pip install yamllint
       shell: sh
 
+    - name: Configure yamllint
+      id: configure
+      run: ${{ github.action_path }}/src/emit_yamllint_yml.sh
+      shell: sh
+
     - name: Lint YAML Files
       run: |-
-        yamllint ${{ inputs.strict == 'true' && '--strict' || '' }} .
+        yamllint -c "${CONFIG}" ${{ inputs.strict == 'true' && '--strict' || '' }} .
       shell: sh
+      env:
+        CONFIG: ${{ steps.configure.outputs.config }}
