@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-# src/emit_yamllint_yml.sh
+# src/emit-yamllint-yml.sh
 #
 # Choose the `yamllint` configuration for the lint step. A repository with its
 # own configuration keeps it. Any other repository gets the default below,

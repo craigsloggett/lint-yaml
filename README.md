@@ -3,7 +3,7 @@
 A composite action for linting YAML files.
 
 A repository with its own `yamllint` configuration keeps it. Any other
-repository is linted with the default in `src/emit_yamllint_yml.sh`, written
+repository is linted with the default in `src/emit-yamllint-yml.sh`, written
 outside the workspace.
 
 ## Usage
@@ -28,9 +28,9 @@ jobs:
         uses: craigsloggett/lint-yaml@v1
 ```
 
-### Inputs
+## Inputs
 
-| Input            | Required? | Default  | Description                                           |
-| ---------------- | --------- | -------- | ----------------------------------------------------- |
-| `python-version` | `false`   | `3.14.5` | The version of Python to use when running `yamllint`. |
-| `strict`         | `false`   | `false`  | Whether to run `yamllint` with `--strict` or not.     |
+| Input            | Required | Default  | Description                                           |
+| ---------------- | -------- | -------- | ----------------------------------------------------- |
+| `python-version` | No       | `3.14.5` | The version of Python to use when running `yamllint`. |
+| `strict`         | No       | `false`  | Whether to run `yamllint` with `--strict` or not.     |
