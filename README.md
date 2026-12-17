@@ -2,6 +2,10 @@
 
 A composite action for linting YAML files.
 
+A repository with its own `yamllint` configuration keeps it. Any other
+repository is linted with the default in `src/emit_yamllint_yml.sh`, written
+outside the workspace.
+
 ## Usage
 
 ```yaml
@@ -26,7 +30,7 @@ jobs:
 
 ### Inputs
 
-| Input            | Required? | Default  | Description                                         |
-| ---------------- | --------- | -------- | --------------------------------------------------- |
-| `python-version` | `false`   | `3.14.2` | The version of Python to use when running yamllint. |
-| `strict`         | `false`   | `false`  | Whether to run `yamllint` with `--strict` or not.   |
+| Input            | Required? | Default  | Description                                           |
+| ---------------- | --------- | -------- | ----------------------------------------------------- |
+| `python-version` | `false`   | `3.14.5` | The version of Python to use when running `yamllint`. |
+| `strict`         | `false`   | `false`  | Whether to run `yamllint` with `--strict` or not.     |
